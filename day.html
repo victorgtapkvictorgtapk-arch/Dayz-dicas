@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DayZ Survival Guide</title>
+  <style>
+    /* ===============================
+       RESET BÁSICO
+    =============================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #111;
+      color: #eee;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===============================
+       HEADER
+    =============================== */
+    header {
+      position: sticky;
+      top: 0;
+      background-color: rgba(20, 20, 20, 0.95);
+      z-index: 1000;
+      border-bottom: 1px solid #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 60px;
+    }
+
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #f44336;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 15px;
+      list-style: none;
+    }
+
+    nav ul li {
+      padding: 10px;
+      transition: 0.3s;
+    }
+
+    nav ul li:hover {
+      color: #f44336;
+    }
+
+    /* ===============================
+       HERO
+    =============================== */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 60vh;
+      background: url('https://wallpapercave.com/wp/wp6781214.jpg') no-repeat center center/cover;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      text-shadow: 1px 1px 6px #000;
+    }
+
+    /* ===============================
+       SEÇÕES
+    =============================== */
+    section {
+      padding: 40px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+      color: #f44336;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    /* MOBILE-FIRST GRID */
+    .grid-2 {
+      grid-template-columns: 1fr;
+    }
+
+    @media(min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(min-width: 1024px) {
+      .grid-2 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      padding: 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+      border: 1px solid #333;
+    }
+
+    .card:hover {
+      border-color: #f44336;
+      transform: scale(1.03);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #f44336;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+    }
+
+    /* ===============================
+       FOOTER
+    =============================== */
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">DayZ Survival Guide</div>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#dicas">Dicas</a></li>
+          <li><a href="#tutoriais">Tutoriais</a></li>
+          <li><a href="#iniciante">Iniciantes</a></li>
+          <li><a href="#veterano">Veteranos</a></li>
+          <li><a href="#mapas">Mapas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1>Sobreviva ao Apocalipse</h1>
+      <p>Guia completo de DayZ para iniciantes e veteranos</p>
+    </div>
+  </section>
+
+  <!-- DICAS -->
+  <section id="dicas">
+    <h2>Dicas Essenciais</h2>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h3>Encontre Recursos</h3>
+        <p>Procure por comida, água e armas com prioridade, evite áreas altamente perigosas no começo.</p>
+      </div>
+      <div class="card">
+        <h3>Escolha seu Caminho</h3>
+        <p>Movimente-se com cautela, use mapas e evite zonas de alto risco, como cidades grandes.</p>
+      </div>
+      <div class="card">
+        <h3>Sobrevivência Noturna</h3>
+        <p>Use lanternas e fogo para se manter seguro à noite, evitando chamar atenção de zumbis.</p>
+      </div>
+      <div class="card">
+        <h3>Cuide da Saúde</h3>
+        <p>Mantenha-se hidratado e evite doenças cuidando do alimento e água consumidos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TUTORIAIS -->
+  <section id="tutoriais">
+    <h2>Tutoriais</h2>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h3>Como Fazer Fogo</h3>
+        <p>Aprenda a criar fogo rapidamente usando materiais encontrados no mapa.</p>
+      </div>
+      <div class="card">
+        <h3>Construindo Abrigos</h3>
+        <p>Guia passo a passo para construir abrigos e proteger-se de inimigos.</p>
+      </div>
+      <div class="card">
+        <h3>Armas e Combate</h3>
+        <p>Domine armas, munições e técnicas de combate para sobreviver em PvP.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INICIANTES -->
+  <section id="iniciante">
+    <h2>Guia para Iniciantes</h2>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h3>Primeiros Passos</h3>
+        <p>Como começar de forma segura, encontrar suprimentos e evitar inimigos iniciais.</p>
+      </div>
+      <div class="card">
+        <h3>Mapas Básicos</h3>
+        <p>Conheça o mapa e os pontos estratégicos para sobreviver nos primeiros dias.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VETERANOS -->
+  <section id="veterano">
+    <h2>Dicas para Veteranos</h2>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h3>Loot Avançado</h3>
+        <p>Como encontrar recursos raros e armas de alto nível sem se expor.</p>
+      </div>
+      <div class="card">
+        <h3>Táticas PvP</h3>
+        <p>Aprenda estratégias para emboscadas, combate em equipe e defesa de território.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPAS -->
+  <section id="mapas">
+    <h2>Mapas e Localizações</h2>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h3>Mapa Oficial</h3>
+        <p>Visualize áreas de loot, cidades e pontos de interesse.</p>
+      </div>
+      <div class="card">
+        <h3>Mapas Detalhados</h3>
+        <p>Mapas interativos para planejamento de rotas e sobrevivência estratégica.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2026 DayZ Survival Guide - Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
